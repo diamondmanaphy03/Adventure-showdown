@@ -7381,6 +7381,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		heightm: 0.4,
 		weightkg: 5.2,
 		color: "Blue",
+		evos: ["Prinplup"],
 		eggGroups: ["Water 1", "Field"],
 	},
 	prinplup: {
@@ -19095,6 +19096,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		color: "Blue",
 		prevo: "Arctibax",
 		evoLevel: 54,
+		tags: ["Bergaliga"],
 		eggGroups: ["Dragon", "Mineral"],
 		otherFormes: ["Baxcalibur-Mega"],
 		formeOrder: ["Baxcalibur", "Baxcalibur-Mega"],

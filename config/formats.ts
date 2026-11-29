@@ -28,6 +28,12 @@ const formatoGenericoVGC = {
 	restricted: ['Bergaliga'],
 };
 
+const formatoGenerico3v3 = {
+	mod: 'gen9',
+	ruleset: ['Bergaliga Bans', 'Standard NatDex', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 3', 'Adjust Level = 50'],
+	restricted: ['Bergaliga'],
+};
+
 export const Formats: import('../sim/dex-formats').FormatList = [
 
 
@@ -43,7 +49,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		ruleset: ['Standard NatDex', 'Insignia Team', 'Bergaliga Bans' , 'Max Level = 82', 'Z-Move Clause'],
 	},
 	{
-		name: "[Gen 9] ND Lider Ayvel Super Effective",
+		name: "[Gen 9] ND Lider Ayvel SE",
 		desc: "All damaging moves are super effective!",
 		mod: 'supereffective',
 		gameType: 'doubles',
@@ -51,7 +57,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		restricted: ['Bergaliga'],
 	},
 	{
-		name: "[Gen 9] ND Lider Ayvel No Effectiveness",
+		name: "[Gen 9] ND Lider Ayvel NE",
 		desc: "All damaging moves are normal effective!",
 		mod: 'noeffectivenes',
 		gameType: 'doubles',
@@ -59,7 +65,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		restricted: ['Bergaliga'],
 	},
 	{
-		name: "[Gen 9] ND Lider Ayvel Not Very Effective",
+		name: "[Gen 9] ND Lider Ayvel NVE",
 		desc: "All damaging moves are not very effective!",
 		mod: 'notveryeffective', 
 		gameType: 'doubles',
@@ -91,7 +97,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		name: "[Gen 9] ND Lider Bryseis LC",
 		mod: 'gen9',
 		gameType: 'doubles',
-		ruleset: ['Standard NatDex', 'Bergaliga Little Cup', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Adjust Level = 100'],
+		ruleset: ['Standard NatDex', 'Bergaliga Little Cup', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted'],
 		//Los Pokemons sin línea evolutiva se desbanean en rulesets.ts porque si no, la regla de restricted y unban colisionan y predomina el unban (no se restringen)
 		restricted: ['Clamperl', 'Cutiefly', 'Drifloon', 'Flittle', 'Meditite', 'Porygon', 'Rufflet', 'Voltorb-Hisui', 'Woobat',
 			'Corsola','Pachirisu','Maractus','Dedenne','Morpeko','Squawkabilly', 'Delibird', 'Plusle', 'Minun', 'Spinda', 'Castform',
@@ -116,7 +122,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 		{
 		...formatoGenericoVGC,
-		name: "[Gen 9] ND Lider Sergio VGC",
+		name: "[Gen 9] ND Lider Davokingesp VGC",
 		desc: "Dobles 4 vs 4 con restricciones de la Bergaliga",
 		gameType: 'doubles',
 
@@ -126,6 +132,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		name: "[Gen 9] ND Lider ???",
 		desc: "Individuales con restricciones de la Bergaliga",
 	},
+	// Custom formats Proyecto Bergastadium Alternativos
 	{
 		section: "Gimansios Bergastadium Alternativos",
 	},
@@ -155,21 +162,21 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		ruleset: ['Standard NatDex', 'Insignia Team', 'Bergaliga Bans' , 'Max Level = 82', 'Z-Move Clause'],
 	},
 	{
-		name: "[Gen 9] ND Lider Ayvel Super Effective Singles",
+		name: "[Gen 9] ND Lider Ayvel SE Singles",
 		desc: "All damaging moves are super effective!",
 		mod: 'supereffective',
 		ruleset: ['Bergaliga Bans', 'Standard NatDex', 'Super Effective Mod', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 2', 'Adjust Level = 100'],
 		restricted: ['Bergaliga'],
 	},
 	{
-		name: "[Gen 9] ND Lider Ayvel No Effectiveness Singles",
+		name: "[Gen 9] ND Lider Ayvel NE Singles",
 		desc: "All damaging moves are normal effective!",
 		mod: 'noeffectivenes',
 		ruleset: ['Bergaliga Bans', 'Standard NatDex', 'No Effectiveness Mod', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 2', 'Adjust Level = 100'],
 		restricted: ['Bergaliga'],
 	},
 	{
-		name: "[Gen 9] ND Lider Ayvel Not Very Effective Singles",
+		name: "[Gen 9] ND Lider Ayvel NVE Singles",
 		desc: "All damaging moves are not very effective!",
 		mod: 'notveryeffective', 
 		ruleset: ['Bergaliga Bans', 'Standard NatDex', 'Not Very Effective Mod', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 2', 'Adjust Level = 100'],
@@ -202,7 +209,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	{
 		name: "[Gen 9] ND Lider Bryseis LC Singles",
 		mod: 'gen9',
-		ruleset: ['Standard NatDex', 'Bergaliga Little Cup', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Adjust Level = 100'],
+		ruleset: ['Standard NatDex', 'Bergaliga Little Cup', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted'],
 		//Los Pokemons sin línea evolutiva se desbanean en rulesets.ts porque si no, la regla de restricted y unban colisionan y predomina el unban (no se restringen)
 		restricted: ['Clamperl', 'Cutiefly', 'Drifloon', 'Flittle', 'Meditite', 'Porygon', 'Rufflet', 'Voltorb-Hisui', 'Woobat',
 			'Corsola','Pachirisu','Maractus','Dedenne','Morpeko','Squawkabilly', 'Delibird', 'Plusle', 'Minun', 'Spinda', 'Castform',
@@ -220,15 +227,15 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		gameType: 'doubles',
 	},
 	{
-		...formatoGenerico,
+		...formatoGenerico3v3,
 		name: "[Gen 9] ND Lider Cacu Singles",
-		desc: "Singles 4 vs 4 con restricciones de la Bergaliga",
+		desc: "Singles 3 vs 3 con restricciones de la Bergaliga",
 
 	},
 		{
 		...formatoGenerico,
-		name: "[Gen 9] ND Lider Sergio Singles",
-		desc: "Singles 4 vs 4 con restricciones de la Bergaliga",
+		name: "[Gen 9] ND Lider Davokingesp Singles",
+		desc: "Singles 6 vs 6 con restricciones de la Bergaliga",
 
 	},
 	{
