@@ -45,7 +45,7 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 			const species = this.dex.species.get(set.species || set.name);
 			const noEvoAllowed = [
 			'Corsola', 'Pachirisu', 'Maractus', 'Dedenne', 'Morpeko', 'Squawkabilly', 'Delibird',
-			'Plusle', 'Minun', 'Spinda', 'Castform', 'Chatot', 'Emolga', 'Togedemaru', 'Luvdisc', 
+			'Plusle', 'Minun', 'Spinda', 'Castform', 'Chatot', 'Emolga', 'Togedemaru', 'Luvdisc', 'Farfetch\u2019d',
 			'Piplup-Sleepy', 'Poipole',
 		].map(this.toID);
 			if (noEvoAllowed.includes(species.id) || noEvoAllowed.includes(this.toID(species.baseSpecies))) return;
