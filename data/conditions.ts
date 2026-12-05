@@ -957,4 +957,52 @@ export const Conditions: import('../sim/dex-conditions').ConditionDataTable = {
 			return bp;
 		},
 	},
+
+	niebla: {
+		name: 'Niebla',
+		effectType: 'Weather',
+		duration: 0, // sin límite de turnos
+		onFieldStart(field, source, effect) {
+			if (effect?.effectType === 'Ability') {
+				this.add('-weather', 'Niebla', '[from] ability: ' + effect.name, `[of] ${source}`);
+			} else {
+				this.add('-weather', 'Niebla');
+			}
+		},
+		onFieldResidualOrder: 1,
+		onFieldResidual() {
+			this.add('-weather', 'Niebla', '[upkeep]');
+			this.eachEvent('Weather');
+		},
+		onFieldEnd() {
+			this.add('-weather', 'none');
+		},
+
+		// Precisión de todos los movimientos: -40%
+		onModifyAccuracy(accuracy) {
+			if (typeof accuracy !== 'number') return;
+			return this.chainModify(0.6);
+		},
+
+		onBasePower(basePower, attacker, defender, move) {
+			if (move.id === 'solarbeam' || move.id === 'solarblade') {
+				this.debug('Niebla: Rayo Solar/Cuchilla Solar debilitado');
+				return this.chainModify(0.5);
+			}
+		},
+		// Meteorobola: potencia doble; el tipo no cambia
+		onModifyMove(move) {
+			if (move.id === 'weatherball') move.basePower *= 2;
+		},
+		// Sol matinal, Luz lunar y Síntesis: curan solo 1/4 de los PS máximos
+		onTryHeal(damage, target, source, effect) {
+			if (effect && ['morningsun', 'moonlight', 'synthesis'].includes(effect.id)) {
+				return Math.floor(target.maxhp / 4);
+			}
+		},
+		// Despejar elimina la niebla
+		onAfterMove(source, target, move) {
+			if (move.id === 'defog') this.field.clearWeather();
+		},
+	},
 };

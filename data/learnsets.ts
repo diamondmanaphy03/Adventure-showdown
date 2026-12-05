@@ -43349,6 +43349,8 @@ export const Learnsets: import('../sim/dex-species').LearnsetDataTable = {
 	},
 	meteoform: {
 		learnset: {
+			heatwave: ["9L1"],
+			waterspout: ["9L1"],
 			freezedry: ["9L1"],
 			shoreup: ["9L1"],
 			amnesia: ["7E", "6E", "5E", "4E"],

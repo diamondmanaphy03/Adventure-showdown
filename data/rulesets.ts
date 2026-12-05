@@ -17,6 +17,18 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 			}
 		},
 	},
+	nieblapermanente: {
+		effectType: 'Rule',
+		name: 'Niebla Permanente',
+		desc: "El combate empieza con niebla, como en Diamante, Perla y Platino. Otro clima o Despejar la eliminan.",
+		onBegin() {
+			this.add('rule', 'Niebla Permanente: el combate empieza con niebla');
+		},
+		onSwitchIn(pokemon) {
+			if (this.turn !== 0 || this.field.weather) return;
+			this.field.setWeather('niebla', pokemon);
+		},
+	},
 	bergaligabans: {
 		effectType: 'ValidatorRule',
 		name: 'Bergaliga Bans',
