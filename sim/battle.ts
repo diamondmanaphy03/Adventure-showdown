@@ -3227,7 +3227,7 @@ export class Battle {
 		if (team) {
 			// Formato Insignia: el equipo aportado se completa con Pokémon aleatorios
 			if (this.ruleTable.has('insigniateam') && team.length === 1) {
-				if (!options.seed) options.seed = this.prng.getSeed();
+				if (!options.seed) options.seed = PRNG.generateSeed();
 				const generator = Teams.getGenerator(this.format, options.seed) as any;
 				return generator.insigniaTeam(team[0]);
 			}
