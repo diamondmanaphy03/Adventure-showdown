@@ -20,13 +20,25 @@ export const Rulesets: import('../sim/dex-formats').FormatDataTable = {
 	nieblapermanente: {
 		effectType: 'Rule',
 		name: 'Niebla Permanente',
-		desc: "El combate empieza con niebla, como en Diamante, Perla y Platino. Otro clima o Despejar la eliminan.",
+		desc: "El combate empieza con niebla (como en Diamante, Perla y Platino). Si otro clima la sustituye, vuelve cuando ese clima termina. Solo Despejar la elimina del todo.",
 		onBegin() {
-			this.add('rule', 'Niebla Permanente: el combate empieza con niebla');
+			this.add('rule', 'Niebla Permanente: la niebla vuelve tras cualquier otro clima; solo Despejar la elimina');
 		},
 		onSwitchIn(pokemon) {
 			if (this.turn !== 0 || this.field.weather) return;
 			this.field.setWeather('niebla', pokemon);
+		},
+		// Cuando cambia el clima y no queda ninguno, vuelve la niebla
+		onWeatherChange() {
+			if (this.effectState.fogOff) return; // Despejar la eliminó del todo
+			if (this.field.weather) return; // hay otro clima activo
+			this.field.setWeather('niebla');
+		},
+		// Despejar elimina la niebla ahora y para el resto del combate
+		onAfterMove(source, target, move) {
+			if (move.id !== 'defog') return;
+			this.effectState.fogOff = true;
+			if (this.field.weather === 'niebla') this.field.clearWeather();
 		},
 	},
 	bergaligabans: {

@@ -46,7 +46,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		name: "[Gen 9] ND Líder Pichi",
 		desc: "Individuales 6 vs 6: 5 Pokemon random y un Pokemon Insignia",
 		mod: 'gen9',
-		ruleset: ['Standard NatDex', 'Insignia Team', 'Bergaliga Bans' , 'Max Level = 82', 'Z-Move Clause'],
+		ruleset: ['Standard NatDex', 'Insignia Team', 'Bergaliga Bans' , 'Max Level = 82', 'Z-Move Clause', 'Terastal Clause'],
 	},
 	{
 		name: "[Gen 9] ND Lider Ayvel SE",
@@ -161,7 +161,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		desc: "Dobles 6 vs 6: 5 Pokemon random y un Pokemon Líder Pichi",
 		mod: 'gen9',
 		gameType: 'doubles',
-		ruleset: ['Standard NatDex', 'Insignia Team', 'Bergaliga Bans' , 'Max Level = 82', 'Z-Move Clause'],
+		ruleset: ['Standard NatDex', 'Insignia Team', 'Bergaliga Bans' , 'Max Level = 82', 'Z-Move Clause', 'Terastal Clause'],
 	},
 	{
 		name: "[Gen 9] ND Lider Ayvel SE Singles",

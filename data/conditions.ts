@@ -1000,9 +1000,5 @@ export const Conditions: import('../sim/dex-conditions').ConditionDataTable = {
 				return Math.floor(target.maxhp / 4);
 			}
 		},
-		// Despejar elimina la niebla
-		onAfterMove(source, target, move) {
-			if (move.id === 'defog') this.field.clearWeather();
-		},
 	},
 };
