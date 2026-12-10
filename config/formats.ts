@@ -24,13 +24,13 @@ const formatoGenerico = {
 
 const formatoGenericoVGC = {
 	mod: 'gen9',
-	ruleset: ['Bergaliga Bans', 'Standard NatDex', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 4', 'Adjust Level = 50'],
+	ruleset: ['Bergaliga Bans', 'Species Clause', 'Standard AG', 'NatDex Mod', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 4', 'Adjust Level = 50', 'Item Clause'],
 	restricted: ['Bergaliga'],
 };
 
 const formatoGenerico3v3 = {
 	mod: 'gen9',
-	ruleset: ['Bergaliga Bans', 'Standard NatDex', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 3', 'Adjust Level = 50'],
+	ruleset: ['Bergaliga Bans', 'Species Clause', 'Standard AG', 'NatDex Mod', 'Terastal Clause', 'Z-Move Clause', 'Limit Two Restricted', 'Picked Team Size = 3', 'Adjust Level = 50', 'Item Clause'],
 	restricted: ['Bergaliga'],
 };
 
@@ -40,7 +40,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	// Custom formats Proyecto Bergastadium
 	///////////////////////////////////////////////////////////////////
 	{
-		section: "Gimansios Bergastadium",
+		section: "Gimnasios Bergastadium",
 	},
 	{
 		name: "[Gen 9] ND Líder Pichi",
@@ -136,7 +136,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
 	// Custom formats Proyecto Bergastadium Alternativos
 	{
-		section: "Gimansios Bergastadium Alternativos",
+		section: "Gimnasios Bergastadium Alternativos",
 	},
 	{
 		...formatoGenerico,
