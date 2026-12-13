@@ -5800,7 +5800,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 			if (!pokemon.hp) return;
 			for (const foe of pokemon.foes()) {
 				if (!foe.hp) continue;
-				const amount = Math.max(1, Math.floor(foe.baseMaxhp * 6 / 100));
+				const amount = Math.max(1, Math.floor(foe.baseMaxhp * 12 / 100));
 				const dealt = this.damage(amount, foe, pokemon, this.effect);
 				if (dealt) this.heal(dealt, pokemon, foe, this.effect);
 			}

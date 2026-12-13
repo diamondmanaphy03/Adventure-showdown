@@ -21209,7 +21209,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		num: -6002,
 		name: "Vladscore",
 		types: ["Flying", "Poison"],
-		baseStats: { hp: 85, atk: 105, def: 125, spa: 45, spd: 95, spe: 95 },
+		baseStats: { hp: 95, atk: 105, def: 135, spa: 45, spd: 105, spe: 95 },
 		abilities: { 0: "Presencia Vampirica" },
 		heightm: 2,
 		weightkg: 42.5,
