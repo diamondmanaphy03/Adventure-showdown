@@ -561,8 +561,8 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 	},
 	presenciavampirica: {
 		name: "Presencia Vampirica",
-		shortDesc: "Al final del turno, drena el 6% de la vida máxima de cada rival y la cura.",
-		desc: "Al final de cada turno, este Pokémon absorbe el 6% de los PS máximos de cada rival y recupera esa misma cantidad.",
+		shortDesc: "Al final del turno, drena el 12% de la vida máxima de cada rival y la cura.",
+		desc: "Al final de cada turno, este Pokémon absorbe el 12% de los PS máximos de cada rival y recupera esa misma cantidad.",
 	},
 	forewarn: {
 		name: "Forewarn",

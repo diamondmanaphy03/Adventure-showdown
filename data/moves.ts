@@ -21316,7 +21316,7 @@ export const Moves: import('../sim/dex-moves').MoveDataTable = {
 	vampirismo: {
 		num: -1001,
 		accuracy: 100,
-		basePower: 50,
+		basePower: 65,
 		category: "Physical",
 		name: "Vampirismo",
 		pp: 10,
